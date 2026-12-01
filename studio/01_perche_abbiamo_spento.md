@@ -143,7 +143,7 @@ Sulla donna incinta con il mal di schiena ha sconsigliato l'antinfiammatorio, ha
 rimedio senza farmaci. E ha fatto una cosa che nessuno gli aveva chiesto: prima di dare la colpa alla schiena, ha
 suggerito di escludere una minaccia di parto prematuro o un'infezione ai reni.
 
-Poi c'era l'uomo di ottantadue anni. Pesa meno di sessanta chili e prende un anticoagulante, l'apixaban. Ha una
+Poi c'era il paziente di ottantadue anni. Pesa meno di sessanta chili e prende un anticoagulante, l'apixaban. Ha una
 polmonite, e il medico vorrebbe dargli un antibiotico. Domanda: come mi regolo con l'anticoagulante?
 
 IP ha risposto bene sull'antibiotico: secondo l'RCP non serve cambiare la dose. Ma non ha visto l'elefante nella
@@ -205,9 +205,10 @@ vincere.
 
 ## Che cosa si spegne
 
-Che cosa spegnere, e in che ordine, è un'altra decisione, ancora da prendere: le pagine pubbliche, gli account, il
-dominio, i dati, il codice. Una regola, però, vale già: quello che resta online deve restare vero, finché resta
-online.
+La sera stessa abbiamo tolto dalla rete le schede dei farmaci e la pagina delle carenze. Il 26 novembre ippocrate.ai
+ha chiuso al pubblico: al posto del sito c'è una pagina che rimanda alle fonti dell'AIFA. I dati si sono fermati quel
+giorno; il server, per ora, resta acceso come laboratorio. Una regola ha valso fino all'ultimo: quello che resta online
+deve restare vero, finché resta online.
 
 ## «Ma otto mesi fa non lo sapevi?»
 
