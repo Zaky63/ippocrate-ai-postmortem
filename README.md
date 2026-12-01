@@ -13,6 +13,10 @@ quasi: per evitare i miei errori e rifare, se servono, le cose che hanno funzion
 
 Si comincia dall'[articolo zero](studio/00_articolo_zero.md), che presenta la serie in pochi minuti.
 
+La serie esce anche come newsletter, un capitolo ogni venerdì: su
+[LinkedIn](https://www.linkedin.com/newsletters/costruire-da-soli-con-l-ia-7532097635311325184/) e su
+[Substack](https://maurizioacampora.substack.com), dove arriva anche per mail.
+
 ## Lo studio
 
 0. [Ho spento il mio prodotto dopo otto mesi. Vi racconto perché, e che cosa ho imparato](studio/00_articolo_zero.md)
