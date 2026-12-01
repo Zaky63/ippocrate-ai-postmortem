@@ -19,17 +19,27 @@ La serie esce anche come newsletter, un capitolo ogni venerdì: su
 
 ## Lo studio
 
-0. [Ho spento il mio prodotto dopo otto mesi. Vi racconto perché, e che cosa ho imparato](studio/00_articolo_zero.md)
-1. [Perché abbiamo spento ippocrate.ai](studio/01_perche_abbiamo_spento.md)
-2. [Un'azienda di una persona e due Claude](studio/02_una_persona_e_due_claude.md)
-3. [Dai PDF alle risposte](studio/03_dai_pdf_alle_risposte.md)
-4. [Le citazioni inventate](studio/04_le_citazioni_inventate.md)
-5. [Riportare, non elaborare](studio/05_riportare_non_elaborare.md)
-6. [L'asimmetria regolatoria](studio/06_asimmetria_regolatoria.md)
-7. [Che cosa chiede la legge a chi fa software, oggi](studio/07_che_cosa_chiede_la_legge.md)
-8. [Quanto costa](studio/08_quanto_costa.md)
-9. [Prima il prodotto, poi i medici](studio/09_prima_il_prodotto_poi_i_medici.md)
-10. [Cosa rifarei, e cosa lasciamo](studio/10_cosa_rifarei_e_cosa_lasciamo.md)
+0. [Ho spento il mio prodotto dopo otto mesi. Vi racconto perché, e che cosa ho imparato](studio/00_articolo_zero.md):
+   la serie in pochi minuti, e tre lezioni in tre righe.
+1. [Perché abbiamo spento ippocrate.ai](studio/01_perche_abbiamo_spento.md): la prova contro il generalista, per
+   intero, e come rifarla sul vostro prodotto.
+2. [Un'azienda di una persona e due Claude](studio/02_una_persona_e_due_claude.md): il metodo, una chat che progetta,
+   Claude Code che esegue e una persona che decide.
+3. [Dai PDF alle risposte](studio/03_dai_pdf_alle_risposte.md): come diventano una risposta novemila documenti
+   ufficiali, e come si misura che sia giusta.
+4. [Le citazioni inventate](studio/04_le_citazioni_inventate.md): perché un modello che inventa una fonte si ferma
+   solo con un controllo nel codice.
+5. [Riportare, non elaborare](studio/05_riportare_non_elaborare.md): il confine fra un'opera di consultazione e un
+   dispositivo medico.
+6. [L'asimmetria regolatoria](studio/06_asimmetria_regolatoria.md): la stessa frase che pesa in modo diverso a
+   seconda di chi la scrive.
+7. [Che cosa chiede la legge a chi fa software, oggi](studio/07_che_cosa_chiede_la_legge.md): i documenti scritti in
+   casa, e quanto sarebbe costato il parere di un legale.
+8. [Quanto costa](studio/08_quanto_costa.md): il conto vero, voce per voce, dalle fatture.
+9. [Prima il prodotto, poi i medici](studio/09_prima_il_prodotto_poi_i_medici.md): il canale verso i clienti, cercato
+   troppo tardi.
+10. [Cosa rifarei, e cosa lasciamo](studio/10_cosa_rifarei_e_cosa_lasciamo.md): le tre domande da fare prima della
+    prima riga di codice.
 
 Ogni capitolo ha tre parti: il racconto; «Per chi costruisce», con le lezioni da rifare e quelle da evitare; un
 riquadro tecnico, con le cifre esatte e, quando si può, la ricetta per rifare quello che abbiamo fatto.
