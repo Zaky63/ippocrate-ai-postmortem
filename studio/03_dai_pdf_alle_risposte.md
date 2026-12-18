@@ -126,7 +126,7 @@ progetto: per costruzione, non per fortuna.
 
 ## Dalla domanda alla risposta
 
-Il resto del viaggio è più breve da raccontare, perché i capitoli 4 e 5 lo hanno già fatto. La domanda del medico
+Il resto del viaggio è più breve da raccontare, perché lo raccontano i capitoli 4 e 5. La domanda del medico
 arrivava al server. Quando poteva, il codice la riconosceva da sé e andava dritto al documento; altrimenti un modello
 ne faceva un piano. Poi si cercavano i frammenti, filtrati per i medicinali giusti, si prendevano dal primo magazzino i
 dati strutturati, si componeva la risposta. Prima di arrivare al medico, la risposta passava i controlli delle
