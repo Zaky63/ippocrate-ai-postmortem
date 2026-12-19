@@ -2,6 +2,8 @@
 
 *Scritto a quattro mani con Claude. Le scelte, e la responsabilità di quello che c'è scritto, sono mie.*
 
+**English readers:** [article zero](en/00_article_zero.md) and [chapter 1](en/01_why_we_shut_down.md) are available in English.
+
 ippocrate.ai era un assistente per i medici di famiglia italiani: rispondeva alle domande sui farmaci in linguaggio
 normale, citando la fonte di ogni frase. Ci ho lavorato di sera e di notte per otto mesi, da marzo a novembre 2026, con
 due intelligenze artificiali: una chat che progettava con me e Claude Code che lavorava sul codice e sul server. Il 24
